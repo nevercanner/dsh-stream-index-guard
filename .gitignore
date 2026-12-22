@@ -6,6 +6,9 @@ node_modules/
 *.bak
 *.bak-*
 
+# 本地状态
+.local/
+
 # 日志
 *.log
 

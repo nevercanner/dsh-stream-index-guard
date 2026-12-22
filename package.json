@@ -1,13 +1,14 @@
 {
   "name": "@dsh-external/dsh-stream-index-guard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "拦截流式数据，把非法 index 修正为合法值，避免 reasoning-delta index 报错导致整轮失败",
   "private": true,
   "type": "module",
   "main": "./lib/index.js",
   "types": "./lib/types/index.d.ts",
   "files": [
-    "lib"
+    "lib",
+    "cordis.patch.yml"
   ],
   "license": "BSD-3-Clause",
   "peerDependencies": {
@@ -24,5 +25,10 @@
     "build": "bash scripts/build.sh",
     "verify": "node scripts/verify.mjs",
     "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
   }
 }

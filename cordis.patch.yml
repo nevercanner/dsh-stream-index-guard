@@ -1,0 +1,8 @@
+# @dsh-external/dsh-stream-index-guard — 流式 index 容错：把非法 index 修正为合法值
+# 本包在 profile 的 dsh.profile.bundles 里；市场启动校验（dshmarket check.js）要求
+# bundle 必须声明 dsh.bundle.patch，否则整份组合拒绝启动。
+# 新增 entry 必须写在 insert: 块里 —— 顶层行是 patch，目标不存在会成 orphan。
+- insert:
+    - id: dsh-stream-index-guard
+      name: '@dsh-external/dsh-stream-index-guard'
+      config: {}
